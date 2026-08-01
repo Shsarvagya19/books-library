@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library</title>
+    <link href="style.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <h1>GraceLib</h1>
+        <div class="right">
+            <nav class="right-nav">
+            <button class="menu">
+                <span>View & Sort </span>
+                <i class="fa-solid fa-angle-down"></i>
+            </button>
+            <div class="hidden">
+                <section class="view">
+                    <h3>View</h3>
+                    <hr>
+                    <ul>
+                        <li><button class="view-all">All Books</button></li>
+                        <li><button class="view-read">Read</button></li>
+                        <li><button class="view-unread">Unread</button></li>
+                    </ul>
+                </section>
+                <section class="sort">
+                    <h3>Sort</h3>
+                    <hr>
+                    <ul>
+                        <li><button class="sort-asc">A-Z</button></li>
+                        <li><button class="sort-des">Z-A</button></li>
+                    </ul>
+                </section>
+            </div>
+        </nav>
+        <div class="profile">
+                <img src="icons/download (1).jpg" alt="pfp">
+                <span>George okaley</span>
+        </div>
+        </div>
+        
+    </header>
+    <main>
+        <section class="hero">
+            <div class="slogan">
+                <h2>Every Great Story Starts Here</h2>
+                <p>Add books, mark them as read, and build your digital bookshelf.</p>
+            </div>
+            <div class="hero-search">
+                <input type="text" placeholder="e.g. Harry Potter">
+                <button><img src="icons/magnify.svg" alt="search"></button>
+            </div>
+            <div class="hero-action">
+                <button class="add-book">Add book</button>
+            </div>
+        </section>
+        <section class="library">
+            <div class="container">
+                
+                
+            </div>
+        </section>
+
+    </main>
+    <div class="overlay">
+
+    <div class="book-modal">
+
+            <h2>Add New Book</h2>
+
+        <form class="book-form">
+
+            <div class="form-group">
+                <label for="book-title">Title</label>
+                <input
+                    type="text"
+                    id="book-title"
+                    placeholder="Harry Potter"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="book-author">Author</label>
+                <input
+                    type="text"
+                    id="book-author"
+                    placeholder="J.K. Rowling"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="book-pages">Pages</label>
+                <input
+                    type="number"
+                    id="book-pages"
+                    placeholder="350"
+                    min="1"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="book-cover">Cover Image URL</label>
+                <input
+                    type="url"
+                    id="book-cover"
+                    placeholder="https://example.com/cover.jpg"
+                >
+            </div>
+
+            <div class="form-status">
+                <span>Read</span>
+
+                <label class="switch">
+                    <input type="checkbox" id="book-read">
+                    <span class="slider"></span>
+                </label>
+            </div>
+            <div class="modal-actions">
+
+                <button type="button" class="cancel-btn">
+                    cancel
+                </button>
+                <button type="submit" class="submit-btn">
+                    Add Book
+                </button>
+            </div>
+
+        </form>
+
+    </div>
+
+</div>
+    <script src="script.js"></script>
+</body>
+</html>
