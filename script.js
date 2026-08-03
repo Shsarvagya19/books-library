@@ -2,14 +2,28 @@ const myLibrary = [];
 let currSort = "az";
 let editingBookId = null;
 
-function Book(title,author,pages,cover,read){
-    this.id= crypto.randomUUID();
-    this.title = title;
-    this.author = author;
-    this.pages = pages;
-    this.cover = cover;
-    this.read = read;
+class Book{
+    #id = crypto.randomUUID();
+    title = null;
+    author = null;
+    pages = null;
+    cover = null;
+    read = null;
+
+    constructor(title,author,pages,cover,read){
+        this.title = title;
+        this.author = author;
+        this.pages = pages;
+        this.cover = cover;
+        this.read = read;
+    }
+
+    get id(){
+        return this.#id;
+    }
 }
+
+
 function addBookToLib(title,author,pages,cover,read){
     let newBook = new Book(title,author,pages,cover,read);
     myLibrary.push(newBook);
